@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>معرض الصور</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    section {
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: auto;
+      animation: fadeIn 1s ease;
+    }
+
+    h2 {
+      text-align: center;
+      color: #1b5e20;
+      margin-bottom: 30px;
+      font-size: 28px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .gallery-item {
+      background: white;
+      padding: 15px;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+      transition: transform 0.3s, box-shadow 0.3s;
+      text-align: center;
+    }
+
+    .gallery-item:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      border-radius: 12px;
+      border: 3px solid #2e7d32;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    em {
+      color: #388e3c;
+      display: block;
+      margin-top: 5px;
+      font-style: normal;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  📸 معرض الصور 🌿
+</header>
+
+<nav>
+  <a href="index.html">الرئيسية</a>
+  <a href="green.html">ما هي التكنولوجيا الخضراء؟</a>
+  <a href="digital.html">التحول الرقمي</a>
+  <a href="examples.html">أمثلة</a>
+  <a href="governorate.html">في محافظتي</a>
+  <a href="tips.html">نصائح</a>
+  <a href="media.html">صور</a>
+</nav>
+
+<section>
+  <h2>🌍 صور عن التكنولوجيا الخضراء</h2>
+
+  <div class="gallery">
+    <div class="gallery-item">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQczHcP1B--ZB9aD_x2rVnAa3zZQpPnxyRpsA&s" alt="ألواح طاقة شمسية">
+      <p>استخدام الطاقة الشمسية كمصدر نظيف للطاقة  
+      <em>Using solar power as a clean energy source</em></p>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://media.licdn.com/dms/image/v2/D4D12AQHY_d_u6JZQDA/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1695318145480?e=2147483647&v=beta&t=bZIRGoFNs8ICYV9YW4V3aL0jUMEPao-YEQalCUOVzyw" alt="توربينات رياح">
+      <p>طاقة الرياح لتوليد الكهرباء  
+      <em>Wind energy for electricity generation</em></p>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://munakh.org/wp-content/uploads/2022/07/Recycling.jpg" alt="إعادة التدوير">
+      <p>إعادة التدوير لتقليل النفايات  
+      <em>Recycling to reduce waste</em></p>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://i0.wp.com/www.ecomena.org/wp-content/uploads/2013/02/Green_Building.jpg" alt="المباني الخضراء">
+      <p>المباني الخضراء لتوفير الطاقة  
+      <em>Green buildings for energy saving</em></p>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://www.env-news.com/wp-content/uploads/2019/06/iot.jpg" alt="الزراعة الذكية">
+      <p>الزراعة الذكية للحفاظ على المياه  
+      <em>Smart farming to save water</em></p>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://greenc-ev.com/wp-content/uploads/2023/12/Hybrids-vs-Electric-Cars.jpg" alt="سيارة كهربائية">
+      <p>السيارات الكهربائية تقلل التلوث  
+      <em>Electric cars reduce pollution</em></p>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://mediaaws.almasryalyoum.com/news/verylarge/2023/10/13/2221365_0.jpeg" alt="دراجة هوائية">
+      <p>استخدام الدراجات يقلل انبعاثات الكربون  
+      <em>Using bicycles reduces carbon emissions</em></p>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://almaraiksa.com/public/uploads/all/6NM2DDJq69u54U55TuO4bgk4CICdCj7mDijbPanp.webp" alt="تسميد عضوي">
+      <p>التسميد العضوي يحافظ على خصوبة التربة  
+      <em>Composting maintains soil fertility</em></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2025 مشروع جودي - مسابقة التكنولوجيا الخضراء
+</footer>
+
+</body>
+</html>

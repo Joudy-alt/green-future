@@ -1,0 +1,176 @@
+/* تصميم عام للصفحة */
+body {
+  direction: rtl;
+  text-align: right;
+  font-family: "Cairo", sans-serif;
+  background: linear-gradient(135deg, #d4fc79, #96e6a1);
+  margin: 0;
+  padding: 0;
+  color: #222;
+  transition: background 0.5s ease; /* حركة سلسة لتغيير الخلفية */
+  background-attachment: fixed; /* تأثير بسيط عند التمرير */
+}
+
+/* الهيدر */
+header {
+  background: linear-gradient(90deg, #2e7d32, #66bb6a);
+  color: white;
+  padding: 25px 20px; /* زيادة المساحة للتنفس */
+  text-align: center;
+  font-size: 32px;
+  font-weight: bold;
+  letter-spacing: 1.2px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25); /* تحسين الظل */
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  animation: slideDown 1s ease;
+}
+
+/* قائمة التنقل */
+nav {
+  background: #388e3c;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap; /* دعم الشاشات الصغيرة */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 14px 25px;
+  display: block;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+nav a:hover {
+  background: #2e7d32;
+  transform: scale(1.1);
+}
+
+/* الأقسام */
+section {
+  padding: 60px 20px;
+  max-width: 1100px;
+  margin: auto;
+  animation: fadeIn 1.2s ease;
+}
+
+/* عناوين الأقسام */
+h2 {
+  color: #1b5e20;
+  font-size: 28px;
+  margin-bottom: 20px;
+  border-bottom: 3px solid #43a047;
+  display: inline-block;
+  padding-bottom: 6px;
+  font-family: "Tajawal", sans-serif;
+}
+
+/* الفقرات */
+p {
+  font-size: 18px;
+  line-height: 2;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+/* كروت المعلومات */
+.card {
+  background: white;
+  padding: 28px;
+  margin: 25px 0;
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+/* الأزرار */
+button {
+  background: linear-gradient(90deg, #43a047, #66bb6a);
+  border: none;
+  padding: 14px 25px;
+  color: white;
+  font-size: 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+button:hover {
+  background: linear-gradient(90deg, #2e7d32, #43a047);
+  transform: scale(1.1) translateY(-2px);
+}
+
+/* الصور والفيديوهات */
+video, img {
+  margin-top: 25px;
+  max-width: 100%;
+  border: 4px solid #2e7d32;
+  border-radius: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+video:hover, img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* الفوتر */
+footer {
+  margin-top: 60px;
+  background: #2e7d32;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  box-shadow: 0 -4px 10px rgba(0,0,0,0.2);
+}
+
+/* حركة Fade in للأقسام */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(25px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* حركة الهيدر */
+@keyframes slideDown {
+  from { transform: translateY(-100%); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* استجابة للشاشات الصغيرة */
+@media (max-width: 768px) {
+  nav a {
+    padding: 12px 18px;
+    font-size: 14px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  section {
+    padding: 30px 15px;
+  }
+
+  button {
+    padding: 12px 18px;
+    font-size: 14px;
+  }
+}

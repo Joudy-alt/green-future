@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>التكنولوجيا الخضراء</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      direction: rtl;
+      font-family: "Cairo", sans-serif;
+      background: linear-gradient(135deg, #d4fc79, #96e6a1);
+      margin: 0;
+      padding: 0;
+      color: #222;
+    }
+
+    header {
+      background: linear-gradient(90deg, #2e7d32, #66bb6a);
+      color: white;
+      padding: 25px;
+      text-align: center;
+      font-size: 30px;
+      font-weight: bold;
+      border-bottom-left-radius: 20px;
+      border-bottom-right-radius: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.25);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav {
+      background: #388e3c;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 14px 25px;
+      font-weight: bold;
+      border-radius: 8px;
+      transition: all 0.3s;
+    }
+
+    nav a:hover {
+      background: #2e7d32;
+      transform: scale(1.05);
+    }
+
+    section {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 80vh;
+      padding: 20px;
+      animation: fadeIn 1s ease;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      max-width: 800px;
+      text-align: center;
+      animation: slideUp 1s ease;
+    }
+
+    h2 {
+      color: #1b5e20;
+      margin-bottom: 20px;
+    }
+
+    iframe {
+      width: 100%;
+      border-radius: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.8;
+      margin: 15px 0;
+    }
+
+    em {
+      color: #388e3c;
+      display: block;
+      margin-top: 5px;
+      font-style: normal;
+      font-weight: 500;
+    }
+
+    footer {
+      background: #2e7d32;
+      color: white;
+      padding: 15px;
+      text-align: center;
+      font-size: 14px;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      margin-top: 40px;
+    }
+
+    /* حركات */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(30px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  🌿 التكنولوجيا الخضراء لحماية البيئة 🌍
+</header>
+
+<nav>
+  <a href="index.html">الرئيسية</a>
+  <a href="green.html">ما هي التكنولوجيا الخضراء؟</a>
+  <a href="digital.html">التحول الرقمي</a>
+  <a href="examples.html">أمثلة</a>
+  <a href="governorate.html">في محافظتي</a>
+  <a href="tips.html">نصائح</a>
+  <a href="media.html">صور </a>
+</nav>
+
+<section>
+  <div class="card">
+    <h2>🎥 مقدمة عن التكنولوجيا الخضراء</h2>
+
+     <iframe src="https://www.youtube.com/embed/378ckK6KlEk" frameborder="0" allowfullscreen></iframe>
+        <p>Sugar Cookie 🍬</p>
+
+    <p>
+      التكنولوجيا الخضراء هي طريقنا نحو بيئة أنظف ومستقبل أفضل.  
+      <em>Green technology is our path towards a cleaner environment and a better future</em>
+    </p>
+
+    <p>
+      من خلال الابتكار يمكننا تقليل التلوث، إعادة التدوير، واستخدام مصادر طاقة نظيفة.  
+      <em>Through innovation, we can reduce pollution, recycle, and use clean energy sources</em>
+    </p>
+  </div>
+</section>
+
+<footer>
+  © 2025 مشروع جودي - مسابقة التكنولوجيا الخضراء
+</footer>
+
+</body>
+</html>
